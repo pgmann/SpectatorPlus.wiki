@@ -1,0 +1,11 @@
+##I just want the plugin to work.
+
+Then there's no setup required. Just drop the plugin _.jar_ file into your _/plugins/_ folder and start the server.
+
+By default, spectators will be able to teleport to anyone on the server that doesn't have the permission _spectate.hide_.
+
+##There's a problem!
+
+Before reporting it to me, try deopping all players you are testing with (and adding them to the default group if you have a permissions plugin). If that fixes the problem then make sure to give all players the permission _-spectate.hide_ in GroupManager or _spectate.hide: false_ in PermBukkit.
+
+If that doesn't work send me an error log from the console along with an account of what happened [here](https://github.com/pgmann/SpectatorPlus/issues/new).
