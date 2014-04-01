@@ -1,10 +1,6 @@
 #SpectatorPlus wiki
 
-Welcome to the SpectatorPlus wiki. Here you will find information on how to use this plugin!
-
-----
-
-![](http://dev.bukkit.org/media/images/69/789/title.png)
+####· [Download now](http://dev.bukkit.org/bukkit-plugins/spectator/) ·
 
 ----
 
@@ -21,4 +17,5 @@ This plugin attempts to create a standalone spectator mode for anyone to use on 
 For how to use the basic functionality and get started, see [here](). For more advanced topics see the links below.
 
 ----
-####· [Download now](http://dev.bukkit.org/bukkit-plugins/spectator/) ·
+
+![](http://dev.bukkit.org/media/images/69/789/title.png)
