@@ -19,3 +19,5 @@ For how to use the basic functionality and get started, see [here](). For more a
 ----
 
 ![](http://dev.bukkit.org/media/images/69/789/title.png)
+
+----
