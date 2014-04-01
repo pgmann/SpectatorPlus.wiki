@@ -1,6 +1,6 @@
 #SpectatorPlus wiki
 
-####· [Download now](http://dev.bukkit.org/bukkit-plugins/spectator/) ·
+####· [Download now](http://dev.bukkit.org/bukkit-plugins/spectator/) · [[Basic Guide|Basics]] ·
 
 ----
 
