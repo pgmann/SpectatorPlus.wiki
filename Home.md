@@ -15,6 +15,7 @@ This plugin attempts to create a standalone spectator mode for anyone to use on 
 ##How do I use it?
 
 For how to use the basic functionality and get started, see [here](). For more advanced topics see the links below.
+(note this wiki is out of date)
 
 ----
 
